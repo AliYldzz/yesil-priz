@@ -1,0 +1,15 @@
+# Environment & Credentials
+.env
+.eptr2-tgt
+
+# Python cache & compiler output
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Streamlit config/cache
+.streamlit/config.toml
+.streamlit/secrets.toml
